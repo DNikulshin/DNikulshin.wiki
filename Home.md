@@ -4,29 +4,33 @@
 
 > **Monorepo не является монолитом.**
 
-Практический паттерн организации микросервисной системы: единый repository, самостоятельные runtime/deployment boundaries, Evolutionary Design внутри сервисов и явные contracts между сервисами.
+Практический паттерн проектирования и организации микросервисной системы, в котором единый repository сочетается с самостоятельными runtime/deployment boundaries, Evolutionary Design внутри сервисов и явными contracts между сервисами.
 
-### Start here
+### Документация
 
-- [Pattern Overview](Pattern-Overview)
-- [Architecture](Architecture)
-- [Monorepo Structure](Monorepo-Structure)
-- [Service Internal Architecture](Service-Internal-Architecture)
-- [Dependency Rules](Dependency-Rules)
-- [PNPM Workspaces](PNPM-Workspaces)
-- [Turborepo](Turborepo)
-- [Contracts & Communication](Contracts-and-Communication)
-- [Runtime & Data Boundaries](Runtime-and-Data-Boundaries)
-- [Evolution & Extraction](Evolution-and-Extraction)
-- [Anti-Patterns](Anti-Patterns)
-- [Implementation Guide](Implementation-Guide)
-- [Architecture Checklist](Architecture-Checklist)
-- [Glossary](Glossary)
+- [Pattern Overview](01-Pattern-Overview)
+- [Monorepo Structure](02-Monorepo-Structure)
+- [Service Internal Architecture](03-Service-Internal-Architecture)
+- [Runtime Boundaries](04-Runtime-Boundaries)
+- [Packages & Contracts](05-Packages-and-Contracts)
+- [PNPM Workspaces](06-PNPM-Workspaces)
+- [Turborepo](07-Turborepo)
+- [Docker & Deployment](08-Docker-and-Deployment)
+- [Data Ownership](09-Data-Ownership)
+- [Communication & Events](10-Communication-and-Events)
+- [Dependency Graphs & Full Model](11-Dependency-Graphs-and-Model)
+- [Rules & Anti-Patterns](12-Rules-and-Anti-Patterns)
+- [Service Evolution & Extraction](13-Service-Evolution-and-Extraction)
+- [Implementation & Migration](14-Implementation-and-Migration)
+- [Architecture Smells & Enforcement](15-Smells-and-Architecture-Enforcement)
+- [Final Standard & Reference](16-Final-Standard)
 
-### Формула
+### Каноническая формула
 
 ```text
 Evolutionary Design → Ownership → Boundary
 → Directed Dependency → Proven Reuse
 → Explicit Contract → Independent Runtime
 ```
+
+> Эта Wiki является разбитой по темам версией полного исходного Pattern v1.0. Содержание секций не сокращалось при декомпозиции.

@@ -3,35 +3,31 @@
 **Start**
 
 - [Home](Home)
-- [Pattern Overview](Pattern-Overview)
-- [Architecture](Architecture)
+- [Pattern Overview](01-Pattern-Overview)
 
-**Structure**
+**Repository**
 
-- [Monorepo Structure](Monorepo-Structure)
-- [Service Internal Architecture](Service-Internal-Architecture)
-- [Dependency Rules](Dependency-Rules)
-
-**Tooling**
-
-- [PNPM Workspaces](PNPM-Workspaces)
-- [Turborepo](Turborepo)
+- [Monorepo Structure](02-Monorepo-Structure)
+- [Service Internal Architecture](03-Service-Internal-Architecture)
 
 **Boundaries**
 
-- [Contracts & Communication](Contracts-and-Communication)
-- [Runtime & Data Boundaries](Runtime-and-Data-Boundaries)
+- [Runtime Boundaries](04-Runtime-Boundaries)
+- [Data Ownership](09-Data-Ownership)
+- [Communication & Events](10-Communication-and-Events)
 
-**Evolution**
+**Packages & Tooling**
 
-- [Evolution & Extraction](Evolution-and-Extraction)
-- [Anti-Patterns](Anti-Patterns)
+- [Packages & Contracts](05-Packages-and-Contracts)
+- [PNPM Workspaces](06-PNPM-Workspaces)
+- [Turborepo](07-Turborepo)
+- [Docker & Deployment](08-Docker-and-Deployment)
 
-**Implementation**
+**Architecture**
 
-- [Implementation Guide](Implementation-Guide)
-- [Architecture Checklist](Architecture-Checklist)
-
-**Reference**
-
-- [Glossary](Glossary)
+- [Dependency Graphs & Full Model](11-Dependency-Graphs-and-Model)
+- [Rules & Anti-Patterns](12-Rules-and-Anti-Patterns)
+- [Service Evolution & Extraction](13-Service-Evolution-and-Extraction)
+- [Implementation & Migration](14-Implementation-and-Migration)
+- [Architecture Smells & Enforcement](15-Smells-and-Architecture-Enforcement)
+- [Final Standard & Reference](16-Final-Standard)
