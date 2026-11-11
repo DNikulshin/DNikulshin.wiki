@@ -31,3 +31,7 @@
 - [Implementation & Migration](14-Implementation-and-Migration)
 - [Architecture Smells & Enforcement](15-Smells-and-Architecture-Enforcement)
 - [Final Standard & Reference](16-Final-Standard)
+
+**Рабочий процесс**
+
+- [AI в разработке](17-AI-Assisted-Development)
